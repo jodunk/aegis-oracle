@@ -1,0 +1,6 @@
+# Aegis Oracle - Git Ignore for ψ/
+
+active/
+memory/logs/
+learn/
+.awaken-state.json

@@ -1,0 +1,11 @@
+# Aegis Oracle
+*.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.tmp/
+dist/
+node_modules/
